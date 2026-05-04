@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #ff7eb3;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4f9a;
+}
+
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.controls input,
+.controls select {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+.task-list {
+  margin-top: 10px;
+}
+
+.task {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.task:hover {
+  transform: scale(1.02);
+}
+
+.task h3 {
+  margin-bottom: 5px;
+}
+
+
+.low {
+  border-left: 5px solid #00ffae;
+}
+.medium {
+  border-left: 5px solid #ffd000;
+}
+.high {
+  border-left: 5px solid #ff4d4d;
+}
+
+
+.task button {
+  margin-top: 8px;
+  margin-right: 5px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
